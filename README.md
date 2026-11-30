@@ -14,15 +14,15 @@ x install vscode
 
 ## Code insight
 
-Total: **5,540,419** lines of code across **18879** files in the top 5 languages.
+Total: **5,559,698** lines of code across **18935** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 4,521,169 | 468,166 | 576,807 | 16169 |
-| Json | 686,459 | 0 | 49 | 1072 |
-| Css | 87,602 | 8,038 | 17,358 | 582 |
-| Yaml | 74,289 | 1,304 | 4,720 | 799 |
-| Tsx | 52,498 | 3,814 | 6,068 | 257 |
+| TypeScript | 4,539,222 | 470,687 | 578,223 | 16221 |
+| Json | 687,647 | 0 | 49 | 1072 |
+| Css | 87,613 | 8,065 | 17,369 | 585 |
+| Yaml | 74,313 | 1,304 | 4,720 | 800 |
+| Tsx | 52,499 | 3,816 | 6,068 | 257 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.148.0` (2026-11-25)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 195,820 · **Forks**: 45,544 · **Open issues**: 260,134 · **Contributors**: 2,640
+- **Stars**: 195,868 · **Forks**: 43,999 · **Open issues**: 260,190 · **Contributors**: 2,640
 
 ## Totals (cumulative)
 
-- **Releases**: 257 · **Merged PRs**: 59447 · **Open PRs**: 3337 · **Closed issues**: 241486 · **Open issues**: 18648 · **Commits**: 172845
+- **Releases**: 257 · **Merged PRs**: 59514 · **Open PRs**: 3330 · **Closed issues**: 241570 · **Open issues**: 18620 · **Commits**: 172912
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 7 | 2221 | 705 | 1048 | 1399 | 4066 |
-| last60d | 2026-09-30 | 15 | 4708 | 1068 | 2731 | 2646 | 9572 |
-| 90d | 2026-08-31 | 22 | 6534 | 1378 | 4330 | 3711 | 13339 |
-| last180d | 2026-06-02 | 41 | 11268 | 1929 | 9579 | 5976 | 22079 |
-| 360d | 2025-12-04 | 70 | 19781 | 2915 | 30494 | 10652 | 39249 |
-| last720d | 2024-12-09 | 100 | 29820 | 3165 | 59479 | 13443 | 44939 |
+| 30d | 2026-10-31 | 7 | 2253 | 692 | 1068 | 1407 | 4200 |
+| last60d | 2026-10-01 | 14 | 4702 | 1053 | 2738 | 2619 | 9706 |
+| 90d | 2026-09-01 | 22 | 6516 | 1364 | 4326 | 3677 | 13473 |
+| last180d | 2026-06-03 | 41 | 11290 | 1919 | 9554 | 5958 | 22213 |
+| 360d | 2025-12-05 | 70 | 19808 | 2907 | 30393 | 10622 | 39383 |
+| last720d | 2024-12-10 | 100 | 29860 | 3156 | 59510 | 13426 | 44979 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for vscode lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:16:44Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:13:32Z._
