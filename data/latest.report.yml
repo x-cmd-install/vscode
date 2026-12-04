@@ -2,30 +2,30 @@ about:
   description: "Visual Studio Code"
   license: MIT
   homepage: https://code.visualstudio.com
-  head: 87cb49c
+  head: db3bca9
   archived: false
   latestVersion: "1.149.0"
   latestRelease: "1.149.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:24:33Z
+  collectedAt: 2026-12-04T00:58:14Z
 timeline:
   created: 2015-09-03
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 
 popularity:
-  star: 196052
+  star: 195727
   watcher: 3608
-  fork: 43890
+  fork: 43919
   release: 258
-  contributor: 2642
-  pullRequest: 74513
-  issue: 260424
+  contributor: 2644
+  pullRequest: 74628
+  issue: 260522
 language:
-  TypeScript: 250323935
-  CSS: 3711910
-  Rust: 1660712
+  TypeScript: 251506522
+  CSS: 3746447
+  Rust: 1674869
   JavaScript: 1154563
   HTML: 709458
   Inno Setup: 384690
@@ -70,96 +70,96 @@ language:
   Lua: 252
   HLSL: 184
   Hack: 16
-totalBytes: 258939554
+totalBytes: 260170835
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 8
-    mergedPR: 2417
-    openPR: 709
-    closedIssue: 1113
-    openIssue: 1418
-    commit: 4638
+    mergedPR: 2314
+    openPR: 673
+    closedIssue: 1068
+    openIssue: 1385
+    commit: 4824
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 15
-    mergedPR: 4818
-    openPR: 1068
-    closedIssue: 2808
-    openIssue: 2625
-    commit: 10144
+    mergedPR: 4799
+    openPR: 1059
+    closedIssue: 2686
+    openIssue: 2581
+    commit: 10330
   last90d:
-    since: 2026-09-03
-    release: 22
-    mergedPR: 6584
-    openPR: 1377
-    closedIssue: 4372
-    openIssue: 3657
-    commit: 13911
+    since: 2026-09-05
+    release: 21
+    mergedPR: 6609
+    openPR: 1360
+    closedIssue: 4289
+    openIssue: 3613
+    commit: 14097
   last180d:
-    since: 2026-06-05
-    release: 42
-    mergedPR: 11409
-    openPR: 1938
-    closedIssue: 9576
-    openIssue: 5963
-    commit: 22651
+    since: 2026-06-07
+    release: 41
+    mergedPR: 11472
+    openPR: 1936
+    closedIssue: 9579
+    openIssue: 5973
+    commit: 22837
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 71
-    mergedPR: 20036
-    openPR: 2928
-    closedIssue: 30454
-    openIssue: 10643
-    commit: 39821
+    mergedPR: 20048
+    openPR: 2916
+    closedIssue: 30211
+    openIssue: 10621
+    commit: 40007
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 100
-    mergedPR: 30005
-    openPR: 3175
-    closedIssue: 59631
-    openIssue: 13435
-    commit: 45140
+    mergedPR: 30043
+    openPR: 3178
+    closedIssue: 59658
+    openIssue: 13445
+    commit: 45110
 total:
   release: 258
-  mergedPR: 59761
-  openPR: 3350
-  closedIssue: 241797
-  openIssue: 18627
-  commit: 173136
+  mergedPR: 59859
+  openPR: 3353
+  closedIssue: 241884
+  openIssue: 18638
+  commit: 173233
 ---
 path: /home/runner/.x-repo/github.com/microsoft/vscode
-collectedAt: 2026-12-02T21:28:19Z
+collectedAt: 2026-12-04T01:01:20Z
 loc:
   TypeScript:
-    code: 4540597
-    comments: 471964
-    blanks: 576862
-    files: 16203
+    code: 4556639
+    comments: 473661
+    blanks: 578391
+    files: 16260
   Json:
     code: 688375
     comments: 0
     blanks: 49
     files: 1073
   Css:
-    code: 87959
-    comments: 8133
-    blanks: 17451
-    files: 586
+    code: 88918
+    comments: 8192
+    blanks: 17634
+    files: 589
   Yaml:
-    code: 71611
-    comments: 1304
-    blanks: 4675
+    code: 71386
+    comments: 1289
+    blanks: 4595
     files: 786
   Tsx:
-    code: 52295
+    code: 52296
     comments: 3779
     blanks: 6053
     files: 255
   Rust:
-    code: 46147
-    comments: 1540
-    blanks: 4944
+    code: 46511
+    comments: 1551
+    blanks: 4977
     files: 123
   JavaScript:
     code: 42568
@@ -418,19 +418,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 59836
-    blanks: 11717
-    files: 283
+    comments: 59930
+    blanks: 11766
+    files: 284
   Text:
     code: 0
-    comments: 141329
-    blanks: 6611
+    comments: 141328
+    blanks: 6610
     files: 204
 total:
-  code: 5563857
-  comments: 696582
-  blanks: 633826
-  files: 20541
+  code: 5581064
+  comments: 698442
+  blanks: 635539
+  files: 20602
 ---
 date: "2022-08-15"
 repo:
@@ -627,4 +627,4 @@ checks:
     details:
       - 'Info: Dependabot detected'
 ---
-{"id":466434583,"author":{"login":"aeschli","id":6461412,"node_id":"MDQ6VXNlcjY0NjE0MTI=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":true},"node_id":"RE_kwDOAn8RLM4bzToX","tag_name":"1.149.0","target_commitish":"main","name":"1.149.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T22:46:00Z","updated_at":"2026-12-02T14:32:49Z","published_at":"2026-12-02T14:32:49Z","assets":[],"body":"https://code.visualstudio.com/updates/v1_149","reactions":{"total_count":29,"+1":7,"-1":0,"laugh":2,"hooray":5,"confused":0,"heart":7,"rocket":3,"eyes":5}}
+{"id":466434583,"author":{"login":"aeschli","id":6461412,"node_id":"MDQ6VXNlcjY0NjE0MTI=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":true},"node_id":"RE_kwDOAn8RLM4bzToX","tag_name":"1.149.0","target_commitish":"main","name":"1.149.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T22:46:00Z","updated_at":"2026-12-02T14:32:49Z","published_at":"2026-12-02T14:32:49Z","assets":[],"body":"https://code.visualstudio.com/updates/v1_149","reactions":{"total_count":44,"+1":13,"-1":0,"laugh":4,"hooray":8,"confused":0,"heart":8,"rocket":4,"eyes":7}}
