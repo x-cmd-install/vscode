@@ -1,62 +1,34 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: code
-  binname: code
-  visiblename: code
-  version: 1.138.0
-  origversion: 1.138.0-2
-  status: outdated
-  summary: The Open Source build of Visual Studio Code (vscode) editor
-  licenses:
-    - MIT
-- repo: arch
-  subrepo: extra
-  srcname: code
-  binname: code
-  visiblename: code
-  version: 1.138.0
-  origversion: 1.138.0-2
-  status: outdated
-  summary: The Open Source build of Visual Studio Code (vscode) editor
-  licenses:
-    - MIT
-- repo: chocolatey
-  binname: vscode.portable
-  visiblename: Visual Studio Code (Portable)
-  version: 1.74.3
+- repo: npackd_stable64
+  srcname: vs-code64
+  binname: vs-code64
+  visiblename: Visual Studio Code 64 Bit
+  version: "1.148"
   origversion: null
   status: outdated
-  summary: Visual Studio Code
-- repo: scoop
-  subrepo: extras
+  categories:
+    - Development
+- repo: aerynos
+  srcname: vscode-bin
+  visiblename: vscode-bin
+  version: 1.151.1
+  origversion: null
+  status: newest
+  summary: Visual Studio Code (vscode) - Editor for building and debugging modern web and cloud applications (official binary version)
+  licenses:
+    - Distributable
+- repo: aosc
+  srcname: app-editors/vscode
   binname: vscode
   visiblename: vscode
   version: 1.151.1
   origversion: null
   status: newest
-  licenses:
-    - Freeware
-- repo: wikidata
-  srcname: Q19841877
-  visiblename: Visual Studio Code
-  version: 1.148.0
-  origversion: null
-  status: legacy
-  summary: source code editor developed by Microsoft
-  licenses:
-    - MIT License
-    - proprietary license
-- repo: wikidata
-  srcname: Q19841877
-  visiblename: Visual Studio Code
-  version: 1.149.0
-  origversion: null
-  status: outdated
-  summary: source code editor developed by Microsoft
-  licenses:
-    - MIT License
-    - proprietary license
-- repo: manjaro_unstable
+  summary: Visual Studio Code - an extensible code editor from Microsoft
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
+- repo: arch
   subrepo: extra
   srcname: vscode-languageservers
   binname: vscode-css-languageserver
@@ -67,27 +39,6 @@
   summary: CSS/LESS/SCSS language server
   licenses:
     - MIT
-- repo: aerynos
-  srcname: vscode-bin
-  visiblename: vscode-bin
-  version: 1.151.0
-  origversion: null
-  status: outdated
-  summary: Visual Studio Code (vscode) - Editor for building and debugging modern web and cloud applications (official binary version)
-  licenses:
-    - Distributable
-- repo: aosc
-  srcname: app-editors/vscode
-  binname: vscode
-  visiblename: vscode
-  version: 1.151.0
-  origversion: null
-  status: outdated
-  summary: Visual Studio Code - an extensible code editor from Microsoft
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
 - repo: arch
   subrepo: extra
   srcname: vscode-languageservers
@@ -112,13 +63,13 @@
     - MIT
 - repo: arch
   subrepo: extra
-  srcname: vscode-languageservers
-  binname: vscode-css-languageserver
-  visiblename: vscode-css-languageserver
-  version: 1.136.0
-  origversion: 1.136.0-1
+  srcname: code
+  binname: code
+  visiblename: code
+  version: 1.138.0
+  origversion: 1.138.0-2
   status: outdated
-  summary: CSS/LESS/SCSS language server
+  summary: The Open Source build of Visual Studio Code (vscode) editor
   licenses:
     - MIT
 - repo: aur
@@ -149,9 +100,9 @@
   srcname: visual-studio-code-bin
   binname: visual-studio-code-bin
   visiblename: visual-studio-code-bin
-  version: 1.150.0
-  origversion: 1.150.0-1
-  status: outdated
+  version: 1.151.1
+  origversion: 1.151.1-1
+  status: newest
   summary: 'Visual Studio Code (vscode): Editor for building and debugging modern web and cloud applications (official binary version)'
   maintainers:
     - dcelasun@aur
@@ -215,6 +166,13 @@
   origversion: null
   status: legacy
   summary: Visual Studio Code
+- repo: chocolatey
+  binname: vscode.portable
+  visiblename: Visual Studio Code (Portable)
+  version: 1.74.3
+  origversion: null
+  status: outdated
+  summary: Visual Studio Code
 - repo: exherbo
   subrepo: cogitri
   srcname: app-editors/vscode-bin
@@ -232,13 +190,28 @@
   binname: vscode
   visiblename: editors/vscode
   version: 1.151.0
-  origversion: null
+  origversion: 1.151.0_1
   status: outdated
   summary: Visual Studio Code - Open Source ("Code - OSS")
   maintainers:
     - tagattie@freebsd.org
   categories:
     - editors
+- repo: nix_stable_24_11
+  srcname: vscode-with-extensions
+  visiblename: vscode-with-extensions
+  version: 1.99.3
+  origversion: null
+  status: outdated
+  summary: Open source source code editor developed by Microsoft for Windows, Linux and macOS
+  maintainers:
+    - edmund.wu@protonmail.com
+    - nix@hilhorst.be
+    - rjl931189261@126.com
+    - masumrezarock100@gmail.com
+    - grimsleepless@protonmail.com
+  licenses:
+    - Unfree
 - repo: gentoo
   srcname: app-editors/vscode
   visiblename: app-editors/vscode
@@ -304,9 +277,9 @@
 - repo: homebrew_casks
   srcname: visual-studio-code
   visiblename: Microsoft Visual Studio Code
-  version: 1.151.0
+  version: 1.151.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Open-source code editor
 - repo: homebrew_casks
   srcname: visual-studio-code@insiders
@@ -422,6 +395,21 @@
     - W3C
   categories:
     - app-editors
+- repo: nix_stable_25_05
+  srcname: vscode
+  visiblename: vscode
+  version: 1.105.0
+  origversion: null
+  status: outdated
+  summary: Code editor developed by Microsoft
+  maintainers:
+    - edmund.wu@protonmail.com
+    - nix@hilhorst.be
+    - rjl931189261@126.com
+    - masumrezarock100@gmail.com
+    - jean-francois.labonte@brightonlabs.ai
+  licenses:
+    - Unfree
 - repo: liguros_develop
   srcname: app-editors/vscode
   visiblename: app-editors/vscode
@@ -486,24 +474,13 @@
     - app-editors
 - repo: manjaro_stable
   subrepo: extra
-  srcname: vscode-languageservers
-  binname: vscode-json-languageserver
-  visiblename: vscode-json-languageserver
-  version: 1.136.0
-  origversion: 1.136.0-1
+  srcname: code
+  binname: code
+  visiblename: code
+  version: 1.138.0
+  origversion: 1.138.0-2
   status: outdated
-  summary: JSON language server
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: vscode-languageservers
-  binname: vscode-html-languageserver
-  visiblename: vscode-html-languageserver
-  version: 1.136.0
-  origversion: 1.136.0-1
-  status: outdated
-  summary: HTML language server
+  summary: The Open Source build of Visual Studio Code (vscode) editor
   licenses:
     - MIT
 - repo: manjaro_stable
@@ -519,17 +496,6 @@
     - MIT
 - repo: manjaro_stable
   subrepo: extra
-  srcname: code
-  binname: code
-  visiblename: code
-  version: 1.138.0
-  origversion: 1.138.0-2
-  status: outdated
-  summary: The Open Source build of Visual Studio Code (vscode) editor
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
   srcname: vscode-languageservers
   binname: vscode-html-languageserver
   visiblename: vscode-html-languageserver
@@ -539,7 +505,7 @@
   summary: HTML language server
   licenses:
     - MIT
-- repo: manjaro_testing
+- repo: manjaro_stable
   subrepo: extra
   srcname: vscode-languageservers
   binname: vscode-json-languageserver
@@ -563,6 +529,28 @@
     - MIT
 - repo: manjaro_testing
   subrepo: extra
+  srcname: vscode-languageservers
+  binname: vscode-html-languageserver
+  visiblename: vscode-html-languageserver
+  version: 1.136.0
+  origversion: 1.136.0-1
+  status: outdated
+  summary: HTML language server
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: vscode-languageservers
+  binname: vscode-json-languageserver
+  visiblename: vscode-json-languageserver
+  version: 1.136.0
+  origversion: 1.136.0-1
+  status: outdated
+  summary: JSON language server
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
   srcname: code
   binname: code
   visiblename: code
@@ -570,6 +558,17 @@
   origversion: 1.138.0-2
   status: outdated
   summary: The Open Source build of Visual Studio Code (vscode) editor
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: vscode-languageservers
+  binname: vscode-html-languageserver
+  visiblename: vscode-html-languageserver
+  version: 1.136.0
+  origversion: 1.136.0-1
+  status: outdated
+  summary: HTML language server
   licenses:
     - MIT
 - repo: manjaro_unstable
@@ -586,12 +585,23 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: vscode-languageservers
-  binname: vscode-html-languageserver
-  visiblename: vscode-html-languageserver
+  binname: vscode-css-languageserver
+  visiblename: vscode-css-languageserver
   version: 1.136.0
   origversion: 1.136.0-1
   status: outdated
-  summary: HTML language server
+  summary: CSS/LESS/SCSS language server
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: code
+  binname: code
+  visiblename: code
+  version: 1.138.0
+  origversion: 1.138.0-2
+  status: outdated
+  summary: The Open Source build of Visual Studio Code (vscode) editor
   licenses:
     - MIT
 - repo: nix_stable_24_05
@@ -637,36 +647,15 @@
     - grimsleepless@protonmail.com
   licenses:
     - Unfree
-- repo: nix_stable_24_11
-  srcname: vscode-with-extensions
-  visiblename: vscode-with-extensions
-  version: 1.99.3
+- repo: npackd_stable64
+  srcname: vs-code64
+  binname: vs-code64
+  visiblename: Visual Studio Code 64 Bit
+  version: 1.84.2
   origversion: null
-  status: outdated
-  summary: Open source source code editor developed by Microsoft for Windows, Linux and macOS
-  maintainers:
-    - edmund.wu@protonmail.com
-    - nix@hilhorst.be
-    - rjl931189261@126.com
-    - masumrezarock100@gmail.com
-    - grimsleepless@protonmail.com
-  licenses:
-    - Unfree
-- repo: nix_stable_25_05
-  srcname: vscode
-  visiblename: vscode
-  version: 1.105.0
-  origversion: null
-  status: outdated
-  summary: Code editor developed by Microsoft
-  maintainers:
-    - edmund.wu@protonmail.com
-    - nix@hilhorst.be
-    - rjl931189261@126.com
-    - masumrezarock100@gmail.com
-    - jean-francois.labonte@brightonlabs.ai
-  licenses:
-    - Unfree
+  status: legacy
+  categories:
+    - Development
 - repo: nix_stable_25_05
   srcname: vscode-fhs
   visiblename: code
@@ -770,75 +759,6 @@
     - Apache-2.0
     - MIT
 - repo: nix_stable_26_05
-  srcname: vscode
-  visiblename: vscode
-  version: 1.150.0
-  origversion: null
-  status: outdated
-  summary: Code editor developed by Microsoft
-  maintainers:
-    - edmund.wu@protonmail.com
-    - rjl931189261@126.com
-    - masumrezarock100@gmail.com
-    - jean-francois.labonte@brightonlabs.ai
-    - git@wetrustinprize.com
-    - oenu@github
-    - brandon@emergence.ltd
-  licenses:
-    - Unfree
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: vscode
-  binnames:
-    - vscode
-    - vscode-debuginfo
-    - vscode-debugsource
-  visiblename: vscode
-  version: 1.148.0
-  origversion: 1.148.0-3
-  status: outdated
-  summary: Open source source code editor developed by Microsoft
-  maintainers:
-    - temap@mail.ru
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-- repo: nix_stable_26_05
-  srcname: vscode-fhs
-  visiblename: vscode
-  version: 1.150.0
-  origversion: null
-  status: outdated
-  summary: Wrapped variant of vscode which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications
-  maintainers:
-    - edmund.wu@protonmail.com
-    - rjl931189261@126.com
-    - masumrezarock100@gmail.com
-    - jean-francois.labonte@brightonlabs.ai
-    - git@wetrustinprize.com
-    - oenu@github
-    - brandon@emergence.ltd
-  licenses:
-    - Unfree
-- repo: nix_stable_26_05
-  srcname: vscode-with-extensions
-  visiblename: vscode
-  version: 1.150.0
-  origversion: null
-  status: outdated
-  summary: Code editor developed by Microsoft
-  maintainers:
-    - edmund.wu@protonmail.com
-    - rjl931189261@126.com
-    - masumrezarock100@gmail.com
-    - jean-francois.labonte@brightonlabs.ai
-    - git@wetrustinprize.com
-    - oenu@github
-    - brandon@emergence.ltd
-  licenses:
-    - Unfree
-- repo: nix_stable_26_05
   srcname: code
   visiblename: code
   version: 0.6.90
@@ -850,6 +770,57 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_05
+  srcname: vscode
+  visiblename: vscode
+  version: 1.150.0
+  origversion: null
+  status: outdated
+  summary: Code editor developed by Microsoft
+  maintainers:
+    - edmund.wu@protonmail.com
+    - rjl931189261@126.com
+    - masumrezarock100@gmail.com
+    - jean-francois.labonte@brightonlabs.ai
+    - git@wetrustinprize.com
+    - oenu@github
+    - brandon@emergence.ltd
+  licenses:
+    - Unfree
+- repo: nix_stable_26_05
+  srcname: vscode-fhs
+  visiblename: vscode
+  version: 1.150.0
+  origversion: null
+  status: outdated
+  summary: Wrapped variant of vscode which launches in a FHS compatible environment, should allow for easy usage of extensions without nix-specific modifications
+  maintainers:
+    - edmund.wu@protonmail.com
+    - rjl931189261@126.com
+    - masumrezarock100@gmail.com
+    - jean-francois.labonte@brightonlabs.ai
+    - git@wetrustinprize.com
+    - oenu@github
+    - brandon@emergence.ltd
+  licenses:
+    - Unfree
+- repo: nix_stable_26_05
+  srcname: vscode-with-extensions
+  visiblename: vscode
+  version: 1.150.0
+  origversion: null
+  status: outdated
+  summary: Code editor developed by Microsoft
+  maintainers:
+    - edmund.wu@protonmail.com
+    - rjl931189261@126.com
+    - masumrezarock100@gmail.com
+    - jean-francois.labonte@brightonlabs.ai
+    - git@wetrustinprize.com
+    - oenu@github
+    - brandon@emergence.ltd
+  licenses:
+    - Unfree
 - repo: nix_stable_26_11
   srcname: vscode
   visiblename: vscode
@@ -961,24 +932,6 @@
     - brandon@emergence.ltd
   licenses:
     - Unfree
-- repo: rosa_13
-  subrepo: contrib/release
-  srcname: vscode
-  binnames:
-    - vscode
-    - vscode-debuginfo
-    - vscode-debugsource
-  visiblename: vscode
-  version: 1.148.0
-  origversion: 1.148.0-3
-  status: outdated
-  summary: Open source source code editor developed by Microsoft
-  maintainers:
-    - temap@mail.ru
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
 - repo: nix_unstable
   srcname: vscode-with-extensions
   visiblename: vscode
@@ -1069,31 +1022,13 @@
   status: legacy
   categories:
     - Development
-- repo: npackd_stable64
-  srcname: vs-code64
-  binname: vs-code64
-  visiblename: Visual Studio Code 64 Bit
-  version: 1.84.2
-  origversion: null
-  status: legacy
-  categories:
-    - Development
-- repo: npackd_stable64
-  srcname: vs-code64
-  binname: vs-code64
-  visiblename: Visual Studio Code 64 Bit
-  version: "1.148"
-  origversion: null
-  status: outdated
-  categories:
-    - Development
 - repo: pacstall
   srcname: vscode-deb
   binname: vscode-deb
   visiblename: vscode-deb
-  version: 1.150.0
-  origversion: 1.150.0-1
-  status: outdated
+  version: 1.151.1
+  origversion: 1.151.1-1
+  status: newest
   summary: lightweight but powerful source code editor
   maintainers:
     - niontrix@mailbox.org
@@ -1153,11 +1088,56 @@
     - GPLv3
   categories:
     - app:gui
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: vscode
+  binnames:
+    - vscode
+    - vscode-debuginfo
+    - vscode-debugsource
+  visiblename: vscode
+  version: 1.148.0
+  origversion: 1.148.0-3
+  status: outdated
+  summary: Open source source code editor developed by Microsoft
+  maintainers:
+    - temap@mail.ru
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+- repo: rosa_13
+  subrepo: contrib/release
+  srcname: vscode
+  binnames:
+    - vscode
+    - vscode-debuginfo
+    - vscode-debugsource
+  visiblename: vscode
+  version: 1.148.0
+  origversion: 1.148.0-3
+  status: outdated
+  summary: Open source source code editor developed by Microsoft
+  maintainers:
+    - temap@mail.ru
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+- repo: scoop
+  subrepo: extras
+  binname: vscode
+  visiblename: vscode
+  version: 1.151.1
+  origversion: null
+  status: newest
+  licenses:
+    - Freeware
 - repo: scoop
   subrepo: versions
   binname: vscode-insiders
   visiblename: vscode-insiders
-  version: 1.152.0-1797483861308
+  version: 1.152.0-1797637087370
   origversion: null
   status: untrusted
   licenses:
@@ -1176,9 +1156,9 @@
   srcname: vscode
   binname: vscode
   visiblename: vscode
-  version: 1.151.0
+  version: 1.151.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Visual Studio Code (open source version) is a new type of tool that combines the simplicity of a code editor with what developers need for their core edit-build-debug cycle.
   maintainers:
     - harvey@getsol.us
@@ -1191,9 +1171,9 @@
   subrepo: nonfree
   srcname: visual-studio-code-bin
   visiblename: visual-studio-code-bin
-  version: 1.151.0
-  origversion: 1.151.0-1
-  status: outdated
+  version: 1.151.1
+  origversion: 1.151.1-1
+  status: newest
   summary: 'Visual Studio Code (vscode): Editor for building and debugging modern web and cloud applications (official binary version)'
   maintainers:
     - starkos@disroot.org
@@ -1201,9 +1181,9 @@
   srcname: code-oss
   binname: code-oss
   visiblename: code-oss
-  version: 1.151.0
+  version: 1.151.1
   origversion: null
-  status: outdated
+  status: newest
   summary: Visual Studio Code - OSS
   maintainers:
     - licy183@github
@@ -1306,6 +1286,26 @@
   version: 1.148.0-insiders
   origversion: null
   status: legacy
+  summary: source code editor developed by Microsoft
+  licenses:
+    - MIT License
+    - proprietary license
+- repo: wikidata
+  srcname: Q19841877
+  visiblename: Visual Studio Code
+  version: 1.148.0
+  origversion: null
+  status: legacy
+  summary: source code editor developed by Microsoft
+  licenses:
+    - MIT License
+    - proprietary license
+- repo: wikidata
+  srcname: Q19841877
+  visiblename: Visual Studio Code
+  version: 1.149.0
+  origversion: null
+  status: outdated
   summary: source code editor developed by Microsoft
   licenses:
     - MIT License
