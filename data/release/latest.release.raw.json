@@ -43,13 +43,13 @@
   "body": "https://code.visualstudio.com/updates/v1_151",
   "reactions": {
     "url": "https://api.github.com/repos/microsoft/vscode/releases/488844497/reactions",
-    "total_count": 28,
+    "total_count": 29,
     "+1": 18,
     "-1": 0,
     "laugh": 1,
     "hooray": 3,
     "confused": 0,
-    "heart": 4,
+    "heart": 5,
     "rocket": 2,
     "eyes": 0
   }
