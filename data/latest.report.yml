@@ -2,28 +2,28 @@ about:
   description: "Visual Studio Code"
   license: MIT
   homepage: https://code.visualstudio.com
-  head: 19202fa
+  head: 3d82c90
   archived: false
   latestVersion: "1.151.1"
   latestRelease: "1.151.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:32:37Z
+  collectedAt: 2027-01-02T06:03:47Z
 timeline:
   created: 2015-09-03
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-19
   lastRelease: 2026-12-19
   lastPrerelease: 
 popularity:
-  star: 194956
-  watcher: 3653
-  fork: 43570
+  star: 195006
+  watcher: 3652
+  fork: 43575
   release: 262
-  contributor: 2688
-  pullRequest: 76407
-  issue: 261984
+  contributor: 2687
+  pullRequest: 76527
+  issue: 262002
 language:
-  TypeScript: 262548797
+  TypeScript: 262576022
   CSS: 3908246
   Rust: 1700272
   JavaScript: 1163227
@@ -69,74 +69,74 @@ language:
   Lua: 252
   HLSL: 184
   Hack: 16
-totalBytes: 271401926
+totalBytes: 271429151
 recent:
   last30d:
-    since: 2026-12-02
-    release: 5
-    mergedPR: 1182
-    openPR: 551
-    closedIssue: 572
-    openIssue: 1024
-    commit: 2316
+    since: 2026-12-03
+    release: 4
+    mergedPR: 1111
+    openPR: 648
+    closedIssue: 525
+    openIssue: 1002
+    commit: 2335
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 12
-    mergedPR: 3684
-    openPR: 1089
-    closedIssue: 2019
-    openIssue: 2113
-    commit: 7673
+    mergedPR: 3576
+    openPR: 1178
+    closedIssue: 1966
+    openIssue: 2092
+    commit: 7692
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 19
-    mergedPR: 6092
-    openPR: 1404
-    closedIssue: 3914
-    openIssue: 3116
-    commit: 12974
+    mergedPR: 6069
+    openPR: 1499
+    closedIssue: 3885
+    openIssue: 3113
+    commit: 12993
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 38
-    mergedPR: 11265
-    openPR: 2083
-    closedIssue: 9435
-    openIssue: 5386
-    commit: 22616
+    mergedPR: 11225
+    openPR: 2182
+    closedIssue: 9333
+    openIssue: 5338
+    commit: 22635
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 73
-    mergedPR: 20681
-    openPR: 2983
-    closedIssue: 30069
-    openIssue: 9305
-    commit: 41181
+    mergedPR: 20649
+    openPR: 3088
+    closedIssue: 29960
+    openIssue: 9287
+    commit: 41200
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 30846
-    openPR: 3268
-    closedIssue: 61402
-    openIssue: 12155
-    commit: 45786
+    mergedPR: 30855
+    openPR: 3373
+    closedIssue: 61393
+    openIssue: 12162
+    commit: 45793
 total:
   release: 262
-  mergedPR: 61046
-  openPR: 3424
-  closedIssue: 244861
-  openIssue: 17123
-  commit: 174384
+  mergedPR: 61058
+  openPR: 3529
+  closedIssue: 244881
+  openIssue: 17121
+  commit: 174396
 ---
 path: /home/runner/.x-repo/github.com/microsoft/vscode
-collectedAt: 2027-01-01T06:35:54Z
+collectedAt: 2027-01-02T06:07:02Z
 loc:
   TypeScript:
-    code: 4739488
-    comments: 484268
-    blanks: 592440
-    files: 15718
+    code: 4739982
+    comments: 484280
+    blanks: 592476
+    files: 15719
   Json:
-    code: 689290
+    code: 689294
     comments: 0
     blanks: 49
     files: 1074
@@ -426,10 +426,10 @@ loc:
     blanks: 6610
     files: 207
 total:
-  code: 5768858
-  comments: 706453
-  blanks: 650471
-  files: 20091
+  code: 5769356
+  comments: 706465
+  blanks: 650507
+  files: 20092
 ---
 date: "2022-08-15"
 repo:
